@@ -1,0 +1,9 @@
+{
+  "trailingSlash": true,
+  "buildCommand": "node build.js",
+  "outputDirectory": "out",
+  "framework": null,
+  "headers": [
+    { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+  ]
+}
