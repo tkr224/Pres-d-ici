@@ -1,0 +1,1 @@
+revoke execute on function public.lier_pro(), public.nouvel_utilisateur(), public.proteger_pro(), public.proteger_profil(), public.signalement_notif(), public.statut_pro_change() from public, anon, authenticated;
